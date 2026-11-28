@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="LibraryManagement.Database/LibraryManagement.Database.csproj" Id="f05df5fa-4544-44a9-81e4-5e1132cf2380" />
   <Project Path="Sep2026.LibraryManagementConsoleApp/Sep2026.LibraryManagementConsoleApp.csproj" />
+  <Project Path="Sep2026.LibraryManagementConsoleApp1/Sep2026.LibraryManagementConsoleApp1.csproj" Id="107ea1c2-f5e0-4485-89ca-d5862b862d78" />
+  <Project Path="Sep2026.ProjectIdea2/Sep2026.ProjectIdea2.csproj" Id="b20e7808-0621-4d6b-b6db-6cac5ef078aa" />
 </Solution>
